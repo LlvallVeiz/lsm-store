@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+# local database directories created while trying the CLI
+*.db/
+mydb/
